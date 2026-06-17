@@ -1,2 +1,2 @@
 # Jup-med
-job information
+Health information
